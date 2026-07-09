@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "mongoose": "^9.7.4",
+    "prompt-sync": "^4.2.0"
+  }
+}
