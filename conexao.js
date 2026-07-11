@@ -1,6 +1,6 @@
 const mongoose = require('mongoose');
 
-// Substitua esta URI pela string de conexão do seu MongoDB (Local ou Atlas)
+//ponha sua string do mongoDB
 const uri = 'mongodb://professor:professor@3.84.147.223:27017/universidade?authSource=admin';
 
 mongoose.connect(uri)
